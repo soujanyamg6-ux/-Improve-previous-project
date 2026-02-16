@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daily Mood Journal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+  <header>
+    <h1>📘 Daily Mood Journal</h1>
+    <button id="themeBtn">🌙</button>
+  </header>
+
+  <div class="stats">
+    <div class="stat">
+      <h3 id="totalCount">0</h3>
+      <p>Total Entries</p>
+    </div>
+    <div class="stat">
+      <h3 id="todayCount">0</h3>
+      <p>Today</p>
+    </div>
+  </div>
+
+  <section class="card">
+    <input type="date" id="date">
+
+    <select id="mood">
+      <option>😀 Happy</option>
+      <option>😌 Relaxed</option>
+      <option>😓 Busy</option>
+      <option>😔 Low</option>
+      <option>🚀 Motivated</option>
+    </select>
+
+    <input type="text" id="activity" placeholder="Activity">
+    <textarea id="note" placeholder="Write note..."></textarea>
+
+    <button id="saveBtn">Add Entry</button>
+  </section>
+
+  <input id="search" placeholder="🔎 Search activity...">
+
+  <h2>Your Records</h2>
+  <div id="entryList"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

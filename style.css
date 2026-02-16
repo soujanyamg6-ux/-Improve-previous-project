@@ -1,0 +1,87 @@
+:root{
+  --bg:#f4f6f9;
+  --card:#ffffff;
+  --text:#222;
+  --accent:#1d9bf0;
+}
+
+body.dark{
+  --bg:#1f2126;
+  --card:#2b2e36;
+  --text:#ffffff;
+}
+
+body{
+  margin:0;
+  font-family:Segoe UI, sans-serif;
+  background:var(--bg);
+  color:var(--text);
+}
+
+.app{
+  width:min(700px,92%);
+  margin:25px auto;
+}
+
+header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+button{
+  background:var(--accent);
+  border:none;
+  color:white;
+  padding:10px;
+  border-radius:8px;
+  cursor:pointer;
+}
+
+.card{
+  background:var(--card);
+  padding:16px;
+  border-radius:12px;
+  box-shadow:0 4px 12px rgba(0,0,0,.08);
+}
+
+input, select, textarea{
+  width:100%;
+  padding:10px;
+  margin:8px 0;
+  border-radius:8px;
+  border:1px solid #ccc;
+}
+
+.stats{
+  display:flex;
+  gap:10px;
+  margin:15px 0;
+}
+
+.stat{
+  flex:1;
+  background:var(--card);
+  padding:12px;
+  border-radius:10px;
+  text-align:center;
+}
+
+.entry{
+  background:var(--card);
+  padding:12px;
+  margin-top:12px;
+  border-radius:10px;
+  border-left:4px solid var(--accent);
+  animation:fade .3s ease;
+}
+
+.entry button{
+  margin-top:8px;
+  margin-right:8px;
+}
+
+@keyframes fade{
+  from{opacity:0;transform:translateY(10px);}
+  to{opacity:1;transform:translateY(0);}
+}
